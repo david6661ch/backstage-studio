@@ -1,0 +1,29 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url("../fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    /* Paleta de colores */
+    --color-negro-carbon: #141418;
+    --color-gris-oscuro: #232329;
+    --color-dorado:#E8B04B;
+    --color-blanco: #F4F4F5;
+    --color-gris-ceniza: #A1A1AA;
+    --color-negro-profundo: #0C0C0E;
+
+    /*fuentes de texto */
+    --fuente-titulos: "Montserrat", sans-serif;
+    --fuente-textos: "Inter", sans-serif;
+}
